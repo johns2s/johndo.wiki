@@ -1,0 +1,1 @@
+How to install a local copy of johnDo and help us develop it!
