@@ -1,6 +1,7 @@
 Nomenclature:
 - git-current is the current master branch
 - 0.1, etc are releases
+- parenthesis next to features in this article show what release they were added in
 
 Release schedule:
 - Release on the fifteenth of every month
@@ -20,4 +21,4 @@ Implemented features:
 - edit tasks
 - change passwords on new settings page (git-current)
 - login and out
-- WYSIWYG editing of tasks (new-lines only)
+- WYSIWYG editing of tasks for line breaks only
