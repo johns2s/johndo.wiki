@@ -5,7 +5,9 @@ Nomenclature:
 
 Release schedule:
 - Release on the fifteenth of every month
-- Odd releases are primarily bug fix and security, and evens are mostly new features.
+- x.0.0 is a new degree of stability/major feature/new design
+- X.x.0 is a feature update
+- x.x.x is a refinement/security update
 
 Roadmap:
 - 0.1 (11/15/17) bugfixes, move to GitHub, settings page
