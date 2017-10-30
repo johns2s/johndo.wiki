@@ -16,3 +16,7 @@ If you're on MacOS, check out [this](https://jason.pureconcepts.net/2016/09/inst
 # Installing johnDo
 
 Make sure git is installed on your computer, then clone this repo to the webserver root (on Fedora Linux, it is /var/www/html). Then (DB)
+
+# Setting Up johnDo
+
+Copy and paste config-example.php into a new config.php file, where you will enter your DB password and username. **Do not remove config-example.php or .gitignore.**
