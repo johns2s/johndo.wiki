@@ -20,3 +20,11 @@ Make sure git is installed on your computer, then clone this repo to the webserv
 # Setting Up johnDo
 
 Copy and paste config-example.php into a new config.php file, where you will enter your DB password and username. **Do not remove config-example.php or .gitignore.**
+
+# Development
+
+Now just fork the repo and develop! You can test your contributions by going to johnDo's address on your webserver, probably http://localhost/johndo.
+
+# Conclusion
+
+Thanks for helping us make johnDo better for everyone!
