@@ -4,7 +4,8 @@ How to install a local copy of johnDo and help us develop it! Note that local in
 
 - Linux
 - Apache/HTTPD
-- PHP 5+
+- PHP 5+ (git-current)
+- PHP 7+ (fix_code_quality branch)
 - MySQL/Mariadb
 
 ## Setting up a development environment and server
