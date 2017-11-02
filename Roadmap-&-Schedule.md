@@ -13,7 +13,7 @@
 - 0.1 (11/15/17) bugfixes, move to GitHub, settings page, fuzzy dates
 - 1.0 (Q2 2018) bigfixes, design polish, stable release, official johnDo on AWS/DigitalOcean
 
-###Planned Features:
+### Planned Features:
 - SMS/Email Alerts
 - Host official johnDo on AWS or DigitalOcean
 - more in issues tab
