@@ -10,17 +10,20 @@ Release schedule:
 - x.x.x is a refinement/security update
 
 Roadmap:
-- 0.1 (11/15/17) bugfixes, move to GitHub, settings page
+- 0.1 (11/15/17) bugfixes, move to GitHub, settings page, fuzzy dates
+- 1.0 (no release date) bigfixes, design polish, stable release, official johnDo on AWS/DigitalOcean
+- 2.0 (no release date) Switch to MVC framework (Django or Laravel), add a frontend JS framework (angular, react, polymer, vue)
 
 Planned Features:
-- Fuzzy/Semi-fuzzy dates
 - SMS/Email Alerts
 - Host official johnDo on AWS or DigitalOcean
+- more in issues tab
 
 Implemented features:
 - add tasks
 - delete tasks
 - edit tasks
 - change passwords on new settings page (git-current)
+- Fuzzy/Semi-fuzzy dates (git-current)
 - login and out
 - WYSIWYG editing of tasks for line breaks only
