@@ -11,6 +11,7 @@
 
 ### Roadmap:
 - 0.1 (11/15/17) bugfixes, move to GitHub, settings page, fuzzy dates
+- 0.2 (12/15/17) bugfixes, new homepage, more tba
 - 1.0 (Q2 2018) bigfixes, design polish, stable release, official johnDo on AWS/DigitalOcean
 
 ### Planned Features:
