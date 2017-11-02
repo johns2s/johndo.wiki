@@ -11,8 +11,14 @@ Release schedule:
 
 Roadmap:
 - 0.1 (11/15/17) bugfixes, move to GitHub, settings page, fuzzy dates
-- 1.0 (no release date) bigfixes, design polish, stable release, official johnDo on AWS/DigitalOcean
-- 2.0 (no release date) Switch to MVC framework (Django or Laravel), add a frontend JS framework (angular, react, polymer, vue, or mithril)
+- 1.0 (Q2 2018) bigfixes, design polish, stable release, official johnDo on AWS/DigitalOcean
+
+johnDo.next
+- No release date
+    - 2019-ish
+- Redesign
+- Switch to MVC framework (Django or Laravel), add a frontend JS framework (angular, react, polymer, vue, or mithril)
+- Rename
 
 Planned Features:
 - SMS/Email Alerts
