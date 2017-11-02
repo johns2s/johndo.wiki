@@ -32,7 +32,9 @@
 - No release date
     - 2019-ish
 - Redesign
-- Switch to MVC framework (Django or Laravel), add a frontend JS framework (angular, react, polymer, vue, or mithril)
+- Rewrite
+    - Switch to MVC framework (Django or Laravel)
+    - Add a frontend JS framework (angular, react, polymer, vue, aurelia, or mithril)
 - Rename (taskify?)
 - Social task completion/gamification
 - Community-led feature requests
