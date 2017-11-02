@@ -33,6 +33,6 @@
     - 2019-ish
 - Redesign
 - Switch to MVC framework (Django or Laravel), add a frontend JS framework (angular, react, polymer, vue, or mithril)
-- Rename
+- Rename (taskify?)
 - Social task completion/gamification
 - Community-led feature requests
