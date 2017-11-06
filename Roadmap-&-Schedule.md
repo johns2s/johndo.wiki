@@ -1,7 +1,6 @@
 ### Nomenclature:
 - git-current is the current master branch
 - 0.1, etc are releases
-- parenthesis next to features in this article show what release they were added in
 
 ### Release schedule:
 - Release on the fifteenth of every month
@@ -10,7 +9,7 @@
 - x.x.x is a refinement/security update
 
 ### Roadmap:
-- 0.1 (11/15/17) bugfixes, move to GitHub, settings page, fuzzy dates
+- 0.1 (11/06/17) bugfixes, move to GitHub, settings page, fuzzy dates, security fixes
 - 0.2 (12/15/17) bugfixes, new homepage, more tba
 - 1.0 (Q2 2018) bigfixes, design polish, stable release, official johnDo on AWS/DigitalOcean
 
@@ -23,8 +22,8 @@
 - add tasks
 - delete tasks
 - edit tasks
-- change passwords on new settings page (git-current)
-- Fuzzy/Semi-fuzzy dates (git-current)
+- change passwords on new settings page
+- Fuzzy/Semi-fuzzy dates
 - login and out
 - WYSIWYG editing of tasks for line breaks only
 
