@@ -1,1 +1,9 @@
 Welcome to the johndo wiki!
+
+### Project Goals
+
+#### Free Speech & Privacy
+We will be developing features that ensure our users' privacy and right to free speech including task encryption. We seek to be a secure, open alternative to other services. Like Google.
+
+#### Open Source
+Our code will always be open for anyone to modify, redistribute, and improve.
