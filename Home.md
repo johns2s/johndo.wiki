@@ -1,6 +1,6 @@
 Welcome to the johndo wiki!
 
-### Project Goals
+## Project Goals
 
 #### Free Speech & Privacy
 We will be developing features that ensure our users' privacy and right to free speech including task encryption. We seek to be a secure, open alternative to other services like Google Tasks.
@@ -8,7 +8,7 @@ We will be developing features that ensure our users' privacy and right to free 
 #### Open Source
 Our code will always be open for anyone to modify, redistribute, host, and improve.
 
-### Third-party resources
+## Third-party resources
 * Pexels image on the front page (stored locally on server)
 * Aiconica icons (stores locally on server)
 * Moment.JS (served by CDN)
