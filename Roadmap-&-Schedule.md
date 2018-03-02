@@ -4,7 +4,7 @@
 - 0.1, etc are releases
 
 ### Release schedule:
-- Release on the fifteenth of every month
+- Release on the fifteenth of every March, June, September, and December
 - x.0.0 is a new degree of stability/major feature/new design
 - X.x.0 is a feature update
 - x.x.x is a refinement/security update
