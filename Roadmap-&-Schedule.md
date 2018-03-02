@@ -12,13 +12,13 @@
 ### Roadmap:
 - 0.1 (11/06/17) bugfixes, move to GitHub, settings page, fuzzy dates, security fixes
   - 0.1.1 (11/15/17) datepicker support
-- 0.2 (12/15/17) bugfixes, new homepage, sort/filter tasks OR tag tasks
-- 0.3
-- 1.0 (Q2 2018) bigfixes, design polish, stable release, official johnDo on AWS/DigitalOcean
+- 0.2 (12/15/17) UX fixes, account deletion bugfixes, image compression for faster loading (1MB vs 10MB!), bugfixes
+- 0.3 (3/15/17) UX fixes, fallback to non-fuzzy dates if JS not working
+- 1.0 (H2 2018) bigfixes, design polish, stable release, official johnDo on AWS/DigitalOcean
 
 ### Planned Features:
-- SMS/Email Alerts
-- Host official johnDo on AWS or DigitalOcean
+- SMS/Email Alerts (with SendGrid or Postmark)
+- Launch johnDo (live website)
 - more in issues tab
 
 ### Implemented features:
