@@ -5,6 +5,7 @@
 
 ### Release schedule:
 - Release on the fifteenth of every March, June, September, and December
+  - Bugfix sometimes released other days too
 - x.0.0 is a new degree of stability/major feature/new design
 - X.x.0 is a feature update
 - x.x.x is a refinement/security update
@@ -13,7 +14,8 @@
 - 0.1 (11/06/17) bugfixes, move to GitHub, settings page, fuzzy dates, security fixes
   - 0.1.1 (11/15/17) datepicker support
 - 0.2 (12/15/17) UX fixes, account deletion bugfixes, image compression for faster loading (1MB vs 10MB!), bugfixes
-- 0.3 (3/15/17) UX fixes, fallback to non-fuzzy dates if JS not working
+  - 0.2.1 (3/2/18) UX fixes
+- 0.3 (3/15/17) UX fixes, today button
 - 1.0 (H2 2018) bigfixes, design polish, stable release, official johnDo on AWS/DigitalOcean
 
 ### Planned Features:
