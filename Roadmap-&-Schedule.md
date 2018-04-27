@@ -15,7 +15,7 @@
   - 0.1.1 (11/15/17) datepicker support
 - 0.2 (12/15/17) UX fixes, account deletion bugfixes, image compression for faster loading (1MB vs 10MB!), bugfixes
   - 0.2.1 (3/2/18) UX fixes
-  - 0.2.2 (5/18 - tbd) Performance improvements, security fixes
+  - 0.2.2 (5/18 - tbd) Bug & security fixes
 - 0.3 (3/15/17) UX fixes, today button
 - 1.0 (H2 2018) bigfixes, design polish, stable release, official johnDo on AWS/DigitalOcean
 
