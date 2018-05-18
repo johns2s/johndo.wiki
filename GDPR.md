@@ -1,0 +1,5 @@
+So what data do/will we keep? We only record your email and password when you sign up and all your current tasks. When you click "finished" on a task, we delete it permanently and keep not log of it. If you choose to delete your account, everything we have on you (email, password, current tasks) is permanently removed with absolutely no log.
+
+Currently, we have no password recovery method and no way to verify your email, so if you forget your password you're done. The only time your data is exounged if you forget your login details is when we delete all accounts (and their associated tasks) if the account a) has at least one task and b) the most recent task is past due by over 200 days as a failsafe if you 
+
+**Either way, we have no actual instance of johnDo for users so it doesn't really matter. Plus we're in the US.**
