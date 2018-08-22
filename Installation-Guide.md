@@ -1,4 +1,4 @@
-How to install a local copy of johnDo and help us develop it! Note that local installations from git are NOT intended for users; rather, once johnDo has progressed a bit, we will host it as a SAAS on AWS or Digitalocean. Installing johnDo yourself is recommended for development/forking purposes only. Please see the LICENSE (Mozilla Public License 2.0) as well.
+How to install a local copy of johnDo and help us develop it! Note that local installations from git are NOT intended for users; rather, if we want to make johnDo available to the general public in the future, we will host it as a SAAS on AWS or Digitalocean. Please see the LICENSE (Mozilla Public License 2.0) as well.
 
 **AGAIN: YOU DO NOT WANT TO INSTALL JOHNDO. IT RELIES ON SOME THIRD-PARTY ACOUNTS TO WORK. THEREFORE IT ONLY WORKS ON OUR DEDICATED INSTANCE. ONLY FOR DEVELOPMENT PURPOSES.**
 
