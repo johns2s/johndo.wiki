@@ -16,7 +16,8 @@
 - 0.2 (12/15/17) UX fixes, account deletion bugfixes, image compression for faster loading (1MB vs 10MB!), bugfixes
   - 0.2.1 (3/2/18) UX fixes
   - 0.2.2 (5/10/18) Bug & security fixes
-- 0.3 (6/30/18) UX fixes & new features
+- 0.3 (9/13/18) Recurring tasks, UX fixes & new features
+- 0.4 (9/30/18) New features & polish
 - 1.0 (no eta) bigfixes, design polish, stable release, official johnDo on AWS/DigitalOcean
 
 ### Planned Features:
