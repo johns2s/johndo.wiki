@@ -17,7 +17,7 @@
   - 0.2.1 (3/2/18) UX fixes
   - 0.2.2 (5/10/18) Bug & security fixes
 - 0.3 (6/30/18) UX fixes & new features
-- 1.0 (H1 2019) bigfixes, design polish, stable release, official johnDo on AWS/DigitalOcean
+- 1.0 (no eta) bigfixes, design polish, stable release, official johnDo on AWS/DigitalOcean
 
 ### Planned Features:
 - SMS/Email Alerts (with SendGrid or Postmark)
@@ -36,7 +36,7 @@
 
 ### johnDo.next:
 - No release date
-    - 2019-ish
+    - 2019-2020-ish
 - Redesign
 - Rewrite
     - Switch to MVC framework (Django or Laravel)
