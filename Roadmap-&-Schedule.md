@@ -8,6 +8,8 @@
   - Bugfix sometimes released other days too
 - x.0.0 is a new degree of stability/major feature/new design
 - X.x.0 is a feature update
+  - even = major refinement and bugfixing
+  - odd = big new feature(s)
 - x.x.x is a refinement/security update
 
 ### Roadmap:
