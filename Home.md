@@ -11,6 +11,5 @@ Our code will always be open for anyone to modify, redistribute, host, and impro
 ## Third-party resources - thank you!
 * Pexels image on the front page (stored locally on server)
 * Aiconica icons (stores locally on server)
-* Moment.JS (served by CDN)
+* Moment.JS (served by CDN) (currently JSDelivr)
 * Fonts (served by Google)
-* VueJS (served by CDN) **POTENTIALLY IN 0.3 -- NOT IMPLEMENTED YET**
