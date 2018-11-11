@@ -19,8 +19,9 @@ If you're on MacOS, check out [this](https://jason.pureconcepts.net/2016/09/inst
 
 Make sure git is installed on your computer, then clone this repo (or download the source of one of our stable-ish [releases](https://github.com/johns2s/johndo/releases)) to the webserver root (for the purposes of this guide, we will assume you are cloning the repo to (webserverRoot)/johndo (on Fedora Linux, the webserver root is /var/www/html). Then make the DB by logging into MySQL or PHPMyAdmin and entering the following:
 
-    CREATE DATABASE johndo; USE johndo; CREATE TABLE users (id INT NOT NULL AUTO_INCREMENT PRIMARY KEY, email TEXT, password TEXT) character set utf8;
-    CREATE TABLE tasks (id INT NOT NULL AUTO_INCREMENT PRIMARY KEY, title TEXT, more TEXT, date TEXT, user TEXT) character set utf8;
+    CREATE DATABASE johndo; USE johndo;
+    CREATE TABLE users (id INT NOT NULL AUTO_INCREMENT PRIMARY KEY, email TEXT, password TEXT) character set utf8;
+    CREATE TABLE tasks (id INT NOT NULL AUTO_INCREMENT PRIMARY KEY, template INT, title TEXT, more TEXT, startDate TEXT, date TEXT, endDate TEXT, freq TEXT, user TEXT) character set utf8;
     CREATE TABLE settings (id INT NOT NULL AUTO_INCREMENT PRIMARY KEY, fuzzyDates TEXT, user TEXT) character set utf8;
 
 # Setting Up johnDo
